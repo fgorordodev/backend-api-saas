@@ -1,3 +1,0 @@
-# Roles API
-
-Role management.

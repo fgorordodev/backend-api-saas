@@ -1,3 +1,0 @@
-# Permissions API
-
-Permission management.
